@@ -1,0 +1,1 @@
+https://hub.docker.com/r/nadya2206/telco-churn-model
