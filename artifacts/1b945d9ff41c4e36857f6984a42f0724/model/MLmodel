@@ -1,0 +1,42 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.19.0
+model_size_bytes: 15987821
+model_uuid: e7b03e0ccb534da88729031ae636fb2d
+run_id: 1b945d9ff41c4e36857f6984a42f0724
+signature:
+  inputs: '[{"type": "double", "name": "gender", "required": true}, {"type": "double",
+    "name": "SeniorCitizen", "required": true}, {"type": "double", "name": "Partner",
+    "required": true}, {"type": "double", "name": "Dependents", "required": true},
+    {"type": "double", "name": "tenure", "required": true}, {"type": "double", "name":
+    "PhoneService", "required": true}, {"type": "double", "name": "MultipleLines",
+    "required": true}, {"type": "double", "name": "OnlineSecurity", "required": true},
+    {"type": "double", "name": "OnlineBackup", "required": true}, {"type": "double",
+    "name": "DeviceProtection", "required": true}, {"type": "double", "name": "TechSupport",
+    "required": true}, {"type": "double", "name": "StreamingTV", "required": true},
+    {"type": "double", "name": "StreamingMovies", "required": true}, {"type": "double",
+    "name": "PaperlessBilling", "required": true}, {"type": "double", "name": "MonthlyCharges",
+    "required": true}, {"type": "double", "name": "TotalCharges", "required": true},
+    {"type": "double", "name": "InternetService_Fiber optic", "required": true}, {"type":
+    "double", "name": "InternetService_No", "required": true}, {"type": "double",
+    "name": "Contract_One year", "required": true}, {"type": "double", "name": "Contract_Two
+    year", "required": true}, {"type": "double", "name": "PaymentMethod_Credit card
+    (automatic)", "required": true}, {"type": "double", "name": "PaymentMethod_Electronic
+    check", "required": true}, {"type": "double", "name": "PaymentMethod_Mailed check",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2026-12-18 06:18:23.662568'
